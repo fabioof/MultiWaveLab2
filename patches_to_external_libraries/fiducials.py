@@ -15,7 +15,7 @@ class FpCollection:
     ###########################################################################
     def __init__(self, s: pyPPG.PPG):
         """
-        The purpose of the FiducialPoints class is to calculate the fiducial points.
+        The purpose of the FiducialPoints.
 
         :param s: object of PPG signal
         :type s: pyPPG.PPG object
